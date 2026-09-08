@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Koffi Désiré Soussou — Applied machine learning</title>
+  <desc id="desc">A dark blue banner with a geometric network of connected nodes. Experiments, evidence, working systems.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102938" />
+      <stop offset="1" stop-color="#09151F" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1080 145) rotate(90) scale(240 330)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32768B" stop-opacity=".23" />
+      <stop offset="1" stop-color="#32768B" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#BCD7DF" fill-opacity=".09" />
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="320" rx="18" /></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="320" fill="url(#background)" />
+    <rect width="1280" height="320" fill="url(#glow)" />
+    <path d="M820 0H1280V320H820Z" fill="url(#grid)" />
+    <rect x="56" y="53" width="28" height="3" rx="1.5" fill="#86D9DC" />
+    <text x="98" y="61" fill="#86D9DC" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="3">APPLIED MACHINE LEARNING</text>
+    <text x="53" y="145" fill="#F5F4EE" font-family="Arial, Helvetica, sans-serif" font-size="61" font-weight="700" letter-spacing="-2">Koffi Désiré Soussou</text>
+    <text x="56" y="195" fill="#BCD0D7" font-family="Arial, Helvetica, sans-serif" font-size="25" letter-spacing=".2">Experiments. Evidence. Working systems.</text>
+    <path d="M56 244H745" stroke="#75939F" stroke-opacity=".27" />
+    <text x="56" y="276" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.5">RETRIEVAL</text>
+    <circle cx="173" cy="270" r="2" fill="#D8B784" />
+    <text x="192" y="276" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.5">REPRESENTATION LEARNING</text>
+    <circle cx="475" cy="270" r="2" fill="#D8B784" />
+    <text x="494" y="276" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.5">EVALUATION</text>
+    <g stroke="#83C8D5" stroke-opacity=".2" stroke-width="1.5">
+      <path d="M899 76L1006 122L1105 66L1202 139L1101 226L1006 122L910 224L1101 226L1202 139" />
+      <path d="M899 76L910 224M1006 122L1022 274L1101 226M1105 66L1101 226M1006 122L1202 139" />
+      <path d="M910 224L868 152L899 76M1105 66L1023 30L899 76" />
+    </g>
+    <path d="M899 76L1006 122L1101 226L1202 139" stroke="#86D9DC" stroke-width="2.5" stroke-opacity=".8" />
+    <circle cx="1006" cy="122" r="28" stroke="#86D9DC" stroke-opacity=".15" />
+    <circle cx="1006" cy="122" r="17" fill="#143541" stroke="#86D9DC" stroke-opacity=".65" />
+    <circle cx="1006" cy="122" r="5" fill="#A3EBE9" />
+    <circle cx="1101" cy="226" r="25" stroke="#D8B784" stroke-opacity=".15" />
+    <circle cx="1101" cy="226" r="12" fill="#283C40" stroke="#D8B784" stroke-opacity=".8" />
+    <circle cx="1101" cy="226" r="4" fill="#E4C28D" />
+    <g fill="#0F2633" stroke="#7AA7B6" stroke-width="1.5">
+      <circle cx="899" cy="76" r="8" />
+      <circle cx="1105" cy="66" r="8" />
+      <circle cx="910" cy="224" r="8" />
+      <circle cx="1202" cy="139" r="8" />
+      <circle cx="1022" cy="274" r="5" />
+      <circle cx="868" cy="152" r="5" />
+      <circle cx="1023" cy="30" r="4" />
+    </g>
+    <circle cx="899" cy="76" r="3" fill="#86D9DC" />
+    <circle cx="1202" cy="139" r="3" fill="#86D9DC" />
+  </g>
+</svg>

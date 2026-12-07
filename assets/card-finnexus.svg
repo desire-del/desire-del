@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">FinNexus</title>
+  <desc id="d">Evidence-grounded RAG over SEC filings: versioned ingestion, hybrid retrieval in PostgreSQL + pgvector and cited answers, so every retrieval change is measured, not assumed. Key result: 79.41%.</desc>
+  <defs>
+    <linearGradient id="bgf2" x1="0" y1="0" x2="1280" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102938" /><stop offset="1" stop-color="#09151F" />
+    </linearGradient>
+    <radialGradient id="glf2" cx="0" cy="0" r="1" gradientTransform="translate(1060 165) scale(448 297)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32768B" stop-opacity=".22" /><stop offset="1" stop-color="#32768B" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clf2"><rect width="1280" height="330" rx="16" /></clipPath>
+  </defs>
+  <g clip-path="url(#clf2)">
+    <rect width="1280" height="330" fill="url(#bgf2)" />
+    <rect width="1280" height="330" fill="url(#glf2)" />
+  </g>
+  <rect x=".75" y=".75" width="1278.5" height="328.5" rx="15.25" stroke="#75939F" stroke-opacity=".28" stroke-width="1.5" />
+  <rect x="56" y="56.4" width="22" height="3" rx="1.5" fill="#86D9DC" /><text x="90" y="64" fill="#86D9DC" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2.4">02 · RAG &amp; RETRIEVAL</text>
+  <text x="56" y="122" fill="#F5F4EE" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" letter-spacing="-1">FinNexus</text>
+  <text x="56" y="176" fill="#BCD0D7" font-family="Arial, Helvetica, sans-serif" font-size="23"><tspan x="56" dy="0">Evidence-grounded RAG over SEC filings: versioned ingestion,</tspan><tspan x="56" dy="34">hybrid retrieval in PostgreSQL + pgvector and cited answers,</tspan><tspan x="56" dy="34">so every retrieval change is measured, not assumed.</tspan></text>
+  <rect x="56" y="272" width="82" height="32" rx="16.0" fill="#143541" stroke="#3E6372" stroke-opacity=".8" /><text x="97.0" y="294" text-anchor="middle" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing=".6">Python</text><rect x="148" y="272" width="120" height="32" rx="16.0" fill="#143541" stroke="#3E6372" stroke-opacity=".8" /><text x="208.0" y="294" text-anchor="middle" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing=".6">PostgreSQL</text><rect x="278" y="272" width="101" height="32" rx="16.0" fill="#143541" stroke="#3E6372" stroke-opacity=".8" /><text x="328.5" y="294" text-anchor="middle" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing=".6">pgvector</text><rect x="389" y="272" width="110" height="32" rx="16.0" fill="#143541" stroke="#3E6372" stroke-opacity=".8" /><text x="444.0" y="294" text-anchor="middle" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing=".6">Streamlit</text>
+  <path d="M868 152V272" stroke="#75939F" stroke-opacity=".3" />
+  <text x="900" y="200" fill="#E4C28D" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">79.41%</text>
+  <text x="902" y="236" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="17"><tspan x="902" dy="0">Hit@20, dense-retrieval baseline</tspan><tspan x="902" dy="26">136-case FinanceBench subset</tspan></text>
+  <text x="1224" y="296" text-anchor="end" fill="#86D9DC" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="1">VIEW PROJECT →</text>
+</svg>

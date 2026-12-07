@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Faithful Medical Question Summarization</title>
+  <desc id="d">Can a reward that penalizes lost medical jargon teach LLMs to keep the terms that matter? SFT, best-of-N, DPO and GRPO on consumer health questions, evaluated on MEDIQA 2021. Key result: 0.289.</desc>
+  <defs>
+    <linearGradient id="bgf1" x1="0" y1="0" x2="1280" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102938" /><stop offset="1" stop-color="#09151F" />
+    </linearGradient>
+    <radialGradient id="glf1" cx="0" cy="0" r="1" gradientTransform="translate(1060 165) scale(448 297)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32768B" stop-opacity=".22" /><stop offset="1" stop-color="#32768B" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clf1"><rect width="1280" height="330" rx="16" /></clipPath>
+  </defs>
+  <g clip-path="url(#clf1)">
+    <rect width="1280" height="330" fill="url(#bgf1)" />
+    <rect width="1280" height="330" fill="url(#glf1)" />
+  </g>
+  <rect x=".75" y=".75" width="1278.5" height="328.5" rx="15.25" stroke="#75939F" stroke-opacity=".28" stroke-width="1.5" />
+  <rect x="56" y="56.4" width="22" height="3" rx="1.5" fill="#86D9DC" /><text x="90" y="64" fill="#86D9DC" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="2.4">01 · CURRENT RESEARCH · LLM POST-TRAINING</text>
+  <text x="56" y="122" fill="#F5F4EE" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" letter-spacing="-1">Faithful Medical Question Summarization</text>
+  <text x="56" y="176" fill="#BCD0D7" font-family="Arial, Helvetica, sans-serif" font-size="23"><tspan x="56" dy="0">Can a reward that penalizes lost medical jargon teach LLMs</tspan><tspan x="56" dy="34">to keep the terms that matter? SFT, best-of-N, DPO and</tspan><tspan x="56" dy="34">GRPO on consumer health questions, evaluated on MEDIQA 2021.</tspan></text>
+  <rect x="56" y="272" width="53" height="32" rx="16.0" fill="#143541" stroke="#3E6372" stroke-opacity=".8" /><text x="82.5" y="294" text-anchor="middle" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing=".6">SFT</text><rect x="119" y="272" width="53" height="32" rx="16.0" fill="#143541" stroke="#3E6372" stroke-opacity=".8" /><text x="145.5" y="294" text-anchor="middle" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing=".6">DPO</text><rect x="182" y="272" width="62" height="32" rx="16.0" fill="#143541" stroke="#3E6372" stroke-opacity=".8" /><text x="213.0" y="294" text-anchor="middle" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing=".6">GRPO</text><rect x="254" y="272" width="62" height="32" rx="16.0" fill="#143541" stroke="#3E6372" stroke-opacity=".8" /><text x="285.0" y="294" text-anchor="middle" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing=".6">LoRA</text><rect x="326" y="272" width="130" height="32" rx="16.0" fill="#143541" stroke="#3E6372" stroke-opacity=".8" /><text x="391.0" y="294" text-anchor="middle" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing=".6">MEDIQA 2021</text>
+  <path d="M868 152V272" stroke="#75939F" stroke-opacity=".3" />
+  <text x="900" y="200" fill="#E4C28D" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">0.289</text>
+  <text x="902" y="236" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="17"><tspan x="902" dy="0">test ROUGE-L, BART-large anchor</tspan><tspan x="902" dy="26">± 0.006 over 3 seeds · reference 0.293</tspan></text>
+  <text x="1224" y="296" text-anchor="end" fill="#86D9DC" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="1">VIEW PROJECT →</text>
+</svg>

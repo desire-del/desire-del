@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">ML from Scratch</title>
+  <desc id="d">Classical algorithms implemented in NumPy, with decision boundaries, runtime measurements and bias–variance experiments.</desc>
+  <defs>
+    <linearGradient id="bgs4" x1="0" y1="0" x2="640" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102938" /><stop offset="1" stop-color="#09151F" />
+    </linearGradient>
+    <radialGradient id="gls4" cx="0" cy="0" r="1" gradientTransform="translate(560 150) scale(224 270)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32768B" stop-opacity=".22" /><stop offset="1" stop-color="#32768B" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="cls4"><rect width="640" height="300" rx="16" /></clipPath>
+  </defs>
+  <g clip-path="url(#cls4)">
+    <rect width="640" height="300" fill="url(#bgs4)" />
+    <rect width="640" height="300" fill="url(#gls4)" />
+  </g>
+  <rect x=".75" y=".75" width="638.5" height="298.5" rx="15.25" stroke="#75939F" stroke-opacity=".28" stroke-width="1.5" />
+  <rect x="40" y="47.2" width="22" height="3" rx="1.5" fill="#86D9DC" /><text x="74" y="54" fill="#86D9DC" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2.4">06 · ML FUNDAMENTALS</text>
+  <text x="40" y="104" fill="#F5F4EE" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" letter-spacing="-.6">ML from Scratch</text>
+  <text x="40" y="150" fill="#BCD0D7" font-family="Arial, Helvetica, sans-serif" font-size="20"><tspan x="40" dy="0">Classical algorithms implemented in NumPy, with</tspan><tspan x="40" dy="29">decision boundaries, runtime measurements and</tspan><tspan x="40" dy="29">bias–variance experiments.</tspan></text>
+  <rect x="40" y="246" width="66" height="30" rx="15.0" fill="#143541" stroke="#3E6372" stroke-opacity=".8" /><text x="73.0" y="266" text-anchor="middle" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing=".6">NumPy</text><rect x="116" y="246" width="100" height="30" rx="15.0" fill="#143541" stroke="#3E6372" stroke-opacity=".8" /><text x="166.0" y="266" text-anchor="middle" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing=".6">Notebooks</text><rect x="226" y="246" width="125" height="30" rx="15.0" fill="#143541" stroke="#3E6372" stroke-opacity=".8" /><text x="288.5" y="266" text-anchor="middle" fill="#9AB5C0" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing=".6">From scratch</text>
+  <text x="600" y="262" text-anchor="end" fill="#86D9DC" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">→</text>
+</svg>
